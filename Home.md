@@ -17,48 +17,48 @@ Welcome to the official JioTV Go Wiki, your comprehensive resource for all thing
 
 ## Introduction
 
-- [Overview of JioTV Go](/Introduction.md#overview-of-jiotv-go)
-- [Join the community on Telegram](/Introduction.md#join-the-community-on-telegram)
+- [Overview of JioTV Go](Introduction#overview-of-jiotv-go)
+- [Join the community on Telegram](Introduction#join-the-community-on-telegram)
 
 ## Usage Guide
 
-- [Using JioTV Go Natively](/Usage-Guide.md#using-jiotv-go-natively)
-- [Android Users, We've Got You Covered!](/Usage-Guide.md#android-users-weve-got-you-covered)
-- [Docker Enthusiasts, Here's Your Shortcut!](/Usage-Guide.md#docker-enthusiasts-heres-your-shortcut)
-- [Optional Customizations](/Usage-Guide.md#optional-customizations)
-- [EPG (Electronic Program Guide)](/Usage-Guide.md#epg-electronic-program-guide)
-- [Proxy](/Usage-Guide.md#proxy)
-- [Remote Deployment Made Easy](/Usage-Guide.md#remote-deployment-made-easy)
+- [Using JioTV Go Natively](Usage-Guide#using-jiotv-go-natively)
+- [Android Users, We've Got You Covered!](Usage-Guide#android-users-weve-got-you-covered)
+- [Docker Enthusiasts, Here's Your Shortcut!](Usage-Guide#docker-enthusiasts-heres-your-shortcut)
+- [Optional Customizations](Usage-Guide#optional-customizations)
+- [EPG (Electronic Program Guide)](Usage-Guide#epg-electronic-program-guide)
+- [Proxy](Usage-Guide#proxy)
+- [Remote Deployment Made Easy](Usage-Guide#remote-deployment-made-easy)
 
 ## Explore Paths and Endpoints
 
-- [Web Paths](/Endpoints.md#web-paths)
-- [API Endpoints](/Endpoints.md#api-endpoints)
+- [Web Paths](Endpoints#web-paths)
+- [API Endpoints](Endpoints#api-endpoints)
 
 ## Sneak Peek with Screenshots
 
-- [Home Page](/Screenshots.md#home-page)
-- [Player Page](/Screenshots.md#player-page)
-- [Login Dialog](/Screenshots.md#login-dialog)
-- [Playing Live TV on VLC Media Player](/Screenshots.md#playing-live-tv-on-vlc-media-player)
+- [Home Page](Screenshots#home-page)
+- [Player Page](Screenshots#player-page)
+- [Login Dialog](Screenshots#login-dialog)
+- [Playing Live TV on VLC Media Player](Screenshots#playing-live-tv-on-vlc-media-player)
 
 ## Dive into Development
 
-- [Using Docker Compose](/Development.md#using-docker-compose)
-- [Using Go Natively](/Development.md#using-go-natively)
-- [TailwindCSS Styling](/Development.md#customize-the-look-with-tailwindCSS)
+- [Using Docker Compose](Development#using-docker-compose)
+- [Using Go Natively](Development#using-go-natively)
+- [TailwindCSS Styling](Development#customize-the-look-with-tailwindCSS)
 
 ## Building JioTV Go from Source
 
-- [Building from Source](/Build-from-Source.md)
+- [Building from Source](Build-from-Source)
 
 ## Let's Make JioTV Go Better Together
 
-- [Report Bugs](/Contributions.md#report-bugs)
-- [Contribute to the Project](/Contributions.md#contribute-to-the-project)
+- [Report Bugs](Contributions#report-bugs)
+- [Contribute to the Project](Contributions#contribute-to-the-project)
 
 ## License
 
-- [License Information](/License.md)
+- [License Information](License)
 
 Explore the wiki's sections to find the information you need. If you have any questions or need assistance, feel free to reach out to our community on [Telegram](https://telegram.me/jiotv_go_chat). We're here to help!
