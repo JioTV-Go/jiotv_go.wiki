@@ -11,7 +11,6 @@ Welcome to the official JioTV Go Wiki, your comprehensive resource for all thing
   - [Explore Paths and Endpoints](#explore-paths-and-endpoints)
   - [Sneak Peek with Screenshots](#sneak-peek-with-screenshots)
   - [Dive into Development](#dive-into-development)
-  - [Customize the Look with TailwindCSS](#customize-the-look-with-tailwindcss)
   - [Building JioTV Go from Source](#building-jiotv-go-from-source)
   - [Let's Make JioTV Go Better Together](#lets-make-jiotv-go-better-together)
   - [License](#license)
@@ -33,33 +32,30 @@ Welcome to the official JioTV Go Wiki, your comprehensive resource for all thing
 
 ## Explore Paths and Endpoints
 
-- [Web Paths](/Explore-Paths-and-Endpoints.md#web-paths)
-- [API Endpoints](/Explore-Paths-and-Endpoints.md#api-endpoints)
+- [Web Paths](/Endpoints.md#web-paths)
+- [API Endpoints](/Endpoints.md#api-endpoints)
 
 ## Sneak Peek with Screenshots
 
-- [Home Page](/Sneak-Peek-with-Screenshots.md#home-page)
-- [Player Page](/Sneak-Peek-with-Screenshots.md#player-page)
-- [Login Dialog](/Sneak-Peek-with-Screenshots.md#login-dialog)
-- [Playing Live TV on VLC Media Player](/Sneak-Peek-with-Screenshots.md#playing-live-tv-on-vlc-media-player)
+- [Home Page](/Screenshots.md#home-page)
+- [Player Page](/Screenshots.md#player-page)
+- [Login Dialog](/Screenshots.md#login-dialog)
+- [Playing Live TV on VLC Media Player](/Screenshots.md#playing-live-tv-on-vlc-media-player)
 
 ## Dive into Development
 
-- [Using Docker Compose](/Dive-into-Development.md#using-docker-compose)
-- [Using Go Natively](/Dive-into-Development.md#using-go-natively)
-
-## Customize the Look with TailwindCSS
-
-- [TailwindCSS Styling](/Customize-the-Look-with-TailwindCSS.md)
+- [Using Docker Compose](/Development.md#using-docker-compose)
+- [Using Go Natively](/Development.md#using-go-natively)
+- [TailwindCSS Styling](/Development.md#customize-the-look-with-tailwindCSS)
 
 ## Building JioTV Go from Source
 
-- [Building from Source](/Building-JioTV-Go-from-Source.md)
+- [Building from Source](/Build-from-Source.md)
 
 ## Let's Make JioTV Go Better Together
 
-- [Report Bugs](/Lets-Make-JioTV-Go-Better-Together.md#report-bugs)
-- [Contribute to the Project](/Lets-Make-JioTV-Go-Better-Together.md#contribute-to-the-project)
+- [Report Bugs](/Contributions.md#report-bugs)
+- [Contribute to the Project](/Contributions.md#contribute-to-the-project)
 
 ## License
 
