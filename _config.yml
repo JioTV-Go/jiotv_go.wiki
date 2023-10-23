@@ -35,7 +35,7 @@ search_enabled: true
 search:
   # Split pages into sections that can be searched individually
   # Supports 1 - 6, default: 2
-  heading_level: 2
+  heading_level: 4
   # Maximum amount of previews per search result
   # Default: 3
   # previews: 2
@@ -86,7 +86,7 @@ aux_links_new_tab: true
 
 # Sort order for navigation links
 # nav_sort: case_insensitive # default, equivalent to nil
-nav_sort: case_sensitive # Capital letters sorted before lowercase
+nav_sort: nil # Capital letters sorted before lowercase
 
 # External navigation links
 nav_external_links:
